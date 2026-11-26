@@ -212,7 +212,7 @@ const translations = {
     "privacy.title": "Privacy policy",
     "privacy.intro":
       "Reaper collects no personal data. There is no account to create, no analytics, no advertising, and no third-party SDK reading over your shoulder. This page says exactly what that means.",
-    "privacy.updated": "Last updated 18 August 2026",
+    "privacy.updated": "Last updated 26 November 2026",
     "privacy.collect.title": "What Reaper collects",
     "privacy.collect.text":
       "Nothing. The app declares no collected data types in its App Privacy report and its privacy manifest, and it does not track you across apps or websites owned by other companies. There is no advertising identifier, no device fingerprinting, and no analytics or crash-reporting SDK in the build.",
@@ -221,7 +221,7 @@ const translations = {
       "Reaper saves your game state locally so you can put the phone down mid-run. That local record holds:",
     "privacy.device.night": "Your current night, hearts, and deepest night reached.",
     "privacy.device.souls": "Lifetime souls taken and the number of merciful nights.",
-    "privacy.device.skin": "Your chosen cloak and whether you have seen the tutorial.",
+    "privacy.device.skin": "Your chosen cloak and scythe trail, and whether you have seen the tutorial.",
     "privacy.device.settings": "Your music, sound, and haptics switches.",
     "privacy.device.note":
       "This is stored in the app's own storage on your device. It never leaves the device, it is not readable by me, and deleting the app deletes it.",
@@ -232,13 +232,13 @@ const translations = {
       "Game Center is entirely optional. Decline the sign-in, or stay signed out, and the game keeps working with local records and never asks again.",
     "privacy.network.title": "Network use",
     "privacy.network.text":
-      "The game makes no network requests of its own. It has no servers, no backend, and no remote configuration. The only network traffic that can occur is Apple's own Game Center syncing, and only when you are signed in.",
+      "The game makes no network requests of its own. It has no servers, no backend, and no remote configuration. The only network traffic that can occur is Apple's own: Game Center syncing when you are signed in, and the App Store checking whether you own the full game.",
     "privacy.children.title": "Children",
     "privacy.children.text":
       "Because Reaper collects nothing, there is nothing for anyone of any age to hand over. The game contains dark themes and pixel-art fantasy violence and carries an age rating on the App Store to match. Parents who want the online element removed can simply leave Game Center signed out.",
     "privacy.purchases.title": "Purchases",
     "privacy.purchases.text":
-      "Reaper ships with every cloak unlocked and no in-app purchases. If paid cloaks are added in a future update, any payment is processed by Apple. I never see your card details, your billing address, or your name.",
+      "Reaper is free to download. Nights 1 to 5 are free; one optional in-app purchase unlocks every night after that. The purchase is made and processed entirely by Apple through the App Store. The game only asks Apple, on your device, whether you own the unlock, and if you bought Reaper back when it was a paid app, it confirms that the same way so you keep everything. I never see your card details, your billing address, your Apple Account, or your name, and no purchase information is sent to me.",
     "privacy.rights.title": "Your rights",
     "privacy.rights.text":
       "There is no personal data of yours in my hands to access, correct, export, or delete, so there is nothing to request. To erase everything the game has stored locally, delete the app. To remove Game Center achievements and scores, use the Game Center settings on your device or contact Apple.",
@@ -463,7 +463,7 @@ const translations = {
     "privacy.title": "Zásady ochrany súkromia",
     "privacy.intro":
       "Reaper nezbiera žiadne osobné údaje. Nie je čo zakladať, žiadna analytika, žiadna reklama a žiadne cudzie SDK ti nekuká cez rameno. Táto stránka presne hovorí, čo to znamená.",
-    "privacy.updated": "Naposledy upravené 18. augusta 2026",
+    "privacy.updated": "Naposledy upravené 26. novembra 2026",
     "privacy.collect.title": "Čo Reaper zbiera",
     "privacy.collect.text":
       "Nič. Aplikácia neuvádza žiadne zbierané typy údajov v hlásení App Privacy ani v manifeste súkromia a nesleduje ťa naprieč aplikáciami či webmi iných spoločností. V zostave nie je reklamný identifikátor, odtlačok zariadenia ani žiadne analytické alebo chybové SDK.",
@@ -472,7 +472,7 @@ const translations = {
       "Reaper ukladá stav hry lokálne, aby si mohol telefón kedykoľvek odložiť. Tento lokálny záznam obsahuje:",
     "privacy.device.night": "Tvoju aktuálnu noc, srdcia a najhlbšiu dosiahnutú noc.",
     "privacy.device.souls": "Celkový počet zobratých duší a počet milosrdných nocí.",
-    "privacy.device.skin": "Vybraný plášť a to, či si už videl tutoriál.",
+    "privacy.device.skin": "Vybraný plášť a stopu kosy a to, či si už videl tutoriál.",
     "privacy.device.settings": "Prepínače hudby, zvuku a haptiky.",
     "privacy.device.note":
       "Ukladá sa to do vlastného úložiska aplikácie v tvojom zariadení. Nikdy ho neopustí, ja to nedokážem prečítať a zmazaním aplikácie sa to vymaže.",
@@ -483,13 +483,13 @@ const translations = {
       "Game Center je úplne dobrovoľné. Odmietni prihlásenie alebo zostaň odhlásený a hra funguje ďalej s lokálnymi rekordmi a už sa nepýta.",
     "privacy.network.title": "Používanie siete",
     "privacy.network.text":
-      "Hra sama neposiela žiadne sieťové požiadavky. Nemá servery, backend ani vzdialenú konfiguráciu. Jediná možná sieťová komunikácia je synchronizácia Game Center od Apple, a to len keď si prihlásený.",
+      "Hra sama neposiela žiadne sieťové požiadavky. Nemá servery, backend ani vzdialenú konfiguráciu. Jediná možná sieťová komunikácia je tá od Apple: synchronizácia Game Center, keď si prihlásený, a overenie v App Store, či vlastníš plnú hru.",
     "privacy.children.title": "Deti",
     "privacy.children.text":
       "Keďže Reaper nič nezbiera, nie je čo odovzdať v žiadnom veku. Hra obsahuje temné motívy a fantazijné pixelové násilie a na App Store má tomu zodpovedajúce vekové hodnotenie. Rodičia, ktorí chcú odstrániť online prvok, môžu jednoducho nechať Game Center odhlásené.",
     "privacy.purchases.title": "Nákupy",
     "privacy.purchases.text":
-      "Reaper vychádza so všetkými plášťami odomknutými a bez nákupov v aplikácii. Ak v budúcej aktualizácii pribudnú platené plášte, platbu spracuje Apple. Nikdy nevidím údaje o karte, fakturačnú adresu ani tvoje meno.",
+      "Reaper je na stiahnutie zadarmo. Noci 1 až 5 sú zadarmo, jeden voliteľný nákup v aplikácii odomkne všetky ďalšie noci. Nákup prebieha a spracúva ho výhradne Apple cez App Store. Hra sa len priamo v zariadení opýta Apple, či odomknutie vlastníš, a ak si si Reaper kúpil ešte ako platenú aplikáciu, overí to rovnako, takže ti všetko zostane. Nikdy nevidím údaje o karte, fakturačnú adresu, tvoj Apple účet ani meno a žiadne údaje o nákupe mi neprichádzajú.",
     "privacy.rights.title": "Tvoje práva",
     "privacy.rights.text":
       "V mojich rukách nie sú žiadne tvoje osobné údaje, ku ktorým by sa dalo pristúpiť, opraviť ich, vyviezť alebo zmazať, takže nie je o čo žiadať. Ak chceš vymazať všetko, čo hra uložila lokálne, zmaž aplikáciu. Úspechy a skóre v Game Center odstrániš cez nastavenia Game Center v zariadení alebo kontaktovaním Apple.",
@@ -713,7 +713,7 @@ const translations = {
     "privacy.title": "Zásady ochrany soukromí",
     "privacy.intro":
       "Reaper nesbírá žádné osobní údaje. Není co zakládat, žádná analytika, žádná reklama a žádná cizí SDK ti nekouká přes rameno. Tato stránka přesně říká, co to znamená.",
-    "privacy.updated": "Naposledy upraveno 18. srpna 2026",
+    "privacy.updated": "Naposledy upraveno 26. listopadu 2026",
     "privacy.collect.title": "Co Reaper sbírá",
     "privacy.collect.text":
       "Nic. Aplikace neuvádí žádné sbírané typy údajů ve zprávě App Privacy ani v manifestu soukromí a nesleduje tě napříč aplikacemi či weby jiných společností. V sestavení není reklamní identifikátor, otisk zařízení ani žádná analytická nebo chybová SDK.",
@@ -722,7 +722,7 @@ const translations = {
       "Reaper ukládá stav hry lokálně, abys mohl telefon kdykoli odložit. Tento lokální záznam obsahuje:",
     "privacy.device.night": "Tvou aktuální noc, srdce a nejhlubší dosaženou noc.",
     "privacy.device.souls": "Celkový počet vzatých duší a počet milosrdných nocí.",
-    "privacy.device.skin": "Vybraný plášť a to, jestli jsi už viděl tutoriál.",
+    "privacy.device.skin": "Vybraný plášť a stopu kosy a to, jestli jsi už viděl tutoriál.",
     "privacy.device.settings": "Přepínače hudby, zvuku a haptiky.",
     "privacy.device.note":
       "Ukládá se to do vlastního úložiště aplikace ve tvém zařízení. Nikdy ho neopustí, já to nedokážu přečíst a smazáním aplikace se to smaže.",
@@ -733,13 +733,13 @@ const translations = {
       "Game Center je zcela dobrovolné. Odmítni přihlášení nebo zůstaň odhlášený a hra funguje dál s lokálními rekordy a už se neptá.",
     "privacy.network.title": "Používání sítě",
     "privacy.network.text":
-      "Hra sama neposílá žádné síťové požadavky. Nemá servery, backend ani vzdálenou konfiguraci. Jediná možná síťová komunikace je synchronizace Game Center od Applu, a to jen když jsi přihlášený.",
+      "Hra sama neposílá žádné síťové požadavky. Nemá servery, backend ani vzdálenou konfiguraci. Jediná možná síťová komunikace je ta od Applu: synchronizace Game Center, když jsi přihlášený, a ověření v App Storu, zda vlastníš plnou hru.",
     "privacy.children.title": "Děti",
     "privacy.children.text":
       "Protože Reaper nic nesbírá, není co odevzdat v žádném věku. Hra obsahuje temné motivy a fantazijní pixelové násilí a na App Storu má tomu odpovídající věkové hodnocení. Rodiče, kteří chtějí odstranit online prvek, můžou jednoduše nechat Game Center odhlášené.",
     "privacy.purchases.title": "Nákupy",
     "privacy.purchases.text":
-      "Reaper vychází se všemi plášti odemčenými a bez nákupů v aplikaci. Pokud v příští aktualizaci přibudou placené pláště, platbu zpracuje Apple. Nikdy nevidím údaje o kartě, fakturační adresu ani tvoje jméno.",
+      "Reaper je ke stažení zdarma. Noci 1 až 5 jsou zdarma, jeden volitelný nákup v aplikaci odemkne všechny další noci. Nákup probíhá a zpracovává ho výhradně Apple přes App Store. Hra se jen přímo v zařízení zeptá Applu, zda odemčení vlastníš, a pokud sis Reaper koupil ještě jako placenou aplikaci, ověří to stejně, takže ti všechno zůstane. Nikdy nevidím údaje o kartě, fakturační adresu, tvůj Apple účet ani jméno a žádné údaje o nákupu mi nechodí.",
     "privacy.rights.title": "Tvoje práva",
     "privacy.rights.text":
       "V mých rukou nejsou žádné tvoje osobní údaje, ke kterým by šlo přistoupit, opravit je, vyvézt nebo smazat, takže není o co žádat. Pokud chceš smazat všechno, co hra uložila lokálně, smaž aplikaci. Úspěchy a skóre v Game Center odstraníš přes nastavení Game Center v zařízení nebo kontaktováním Applu.",

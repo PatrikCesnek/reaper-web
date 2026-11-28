@@ -594,6 +594,18 @@ p {
   font-size: 0.9rem;
 }
 
+/* The 1.1 lands reuse the night strip with equal columns and a name. */
+.lands {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.night h3 {
+  margin-top: 14px;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  color: var(--bone);
+}
+
 .nights-note {
   margin-top: 26px;
   color: var(--dim);
@@ -668,7 +680,7 @@ p {
 .swatches {
   margin-top: 32px;
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 10px;
 }
 
@@ -694,6 +706,15 @@ p {
   font-size: 10.5px;
   letter-spacing: 0.14em;
   color: var(--ash);
+}
+
+.swatch small {
+  display: block;
+  margin-top: 4px;
+  font-family: var(--font-display);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  color: var(--dim);
 }
 
 .cloaks-note {

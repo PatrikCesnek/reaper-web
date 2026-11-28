@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Reaper | Pixel-Art Horror Game for iPhone and iPad</title>
-    <meta name="description" content="Reaper is a pixel-art horror game for iPhone and iPad. You are Death on a quota: take only the marked souls before dawn, because every living soul you reap costs a heart.">
+    <meta name="description" content="Reaper is a pixel-art horror game for iPhone and iPad. You are Death on a quota: take only the marked souls before dawn, because every living soul you reap costs a heart. Free to start, with the first five nights on the house.">
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#0a0a0f">
     <meta name="color-scheme" content="dark">
@@ -37,7 +37,7 @@
         "gamePlatform": ["iPhone", "iPad"],
         "operatingSystem": "iOS 18.0 or later",
         "genre": ["Arcade", "Horror"],
-        "description": "Reaper is a pixel-art horror game for iPhone and iPad. You play Death working a nightly quota: reap only the marked souls before dawn, because every living creature you take costs a heart.",
+        "description": "Reaper is a pixel-art horror game for iPhone and iPad. You play Death working a nightly quota: reap only the marked souls before dawn, because every living creature you take costs a heart. Free to play, with an optional one-time unlock for every night past the fifth.",
         "image": "https://reaper-before-dawn.netlify.app/assets/og-image.png",
         "url": "https://reaper-before-dawn.netlify.app/",
         "inLanguage": "en",
@@ -81,7 +81,7 @@
       <section class="hero">
         <div class="wrap">
           <div>
-            <p class="eyebrow" data-i18n="hero.eyebrow">iPhone and iPad</p>
+            <p class="eyebrow" data-i18n="hero.eyebrow">Free on iPhone and iPad</p>
             <h1>REAPER</h1>
             <p class="hero-text" data-i18n="hero.text">Death on a quota. Your light is small, the night is not, and taking the wrong soul costs a heart.</p>
             <div class="hero-actions">
@@ -148,11 +148,56 @@
             <article class="night reveal">
               <p class="night-no" data-i18n="nights.n15.label">Night 15</p>
               <p class="night-quota">33<span data-i18n="nights.souls">Souls</span></p>
-              <p class="night-meta">5:00</p>
-              <p data-i18n="nights.n15.text">The clock stops growing at five minutes. The quota does not.</p>
+              <p class="night-meta">4:15</p>
+              <p data-i18n="nights.n15.text">Harvest moon: more of the dead walk at once, and dawn comes 45 seconds early.</p>
             </article>
           </div>
           <p class="nights-note" data-i18n="nights.note">Every night is built so the quota can be met without touching a single living creature. The margin just keeps getting thinner, and nothing outruns you: creatures are capped at 85 percent of your speed.</p>
+        </div>
+      </section>
+
+      <section class="section" id="long-night">
+        <div class="wrap">
+          <p class="eyebrow" data-i18n="long.eyebrow">New in 1.1</p>
+          <h2 class="section-title" data-i18n="long.title">The night no longer ends at ten.</h2>
+          <p class="section-lede" data-i18n="long.lede">Every five nights the reaper moves on to new ground, and from night 11 each night brings a twist. Clear a land and you can start the next run there instead of at night 1.</p>
+          <div class="nights lands">
+            <article class="night reveal">
+              <p class="night-no" data-i18n="long.graveyard.label">Nights 1 to 5</p>
+              <h3 data-i18n="long.graveyard.title">The Graveyard</h3>
+              <p data-i18n="long.graveyard.text">Headstones and bones. Where every reaper learns the rule.</p>
+            </article>
+            <article class="night reveal">
+              <p class="night-no" data-i18n="long.forest.label">Nights 6 to 10</p>
+              <h3 data-i18n="long.forest.title">The Black Forest</h3>
+              <p data-i18n="long.forest.text">Pines and dead trees hide what wanders between them.</p>
+            </article>
+            <article class="night reveal">
+              <p class="night-no" data-i18n="long.village.label">Nights 11 to 15</p>
+              <h3 data-i18n="long.village.title">The Plague Village</h3>
+              <p data-i18n="long.village.text">Wooden crosses and barrels, and the first of the twists.</p>
+            </article>
+            <article class="night reveal">
+              <p class="night-no" data-i18n="long.moor.label">Nights 16 to 20</p>
+              <h3 data-i18n="long.moor.title">The Frozen Moor</h3>
+              <p data-i18n="long.moor.text">Cold blue ground and frozen stones. Then the lands begin again, harder.</p>
+            </article>
+          </div>
+          <div class="facts">
+            <div class="fact">
+              <h3 data-i18n="long.fog.title">Fog</h3>
+              <p data-i18n="long.fog.text">Your light shrinks, and your scythe reaches less far.</p>
+            </div>
+            <div class="fact">
+              <h3 data-i18n="long.moon.title">Harvest moon</h3>
+              <p data-i18n="long.moon.text">More of the dead walk at once, but dawn comes sooner.</p>
+            </div>
+            <div class="fact">
+              <h3 data-i18n="long.restless.title">Restless dead</h3>
+              <p data-i18n="long.restless.text">Every creature moves faster. Still never faster than you.</p>
+            </div>
+          </div>
+          <p class="nights-note" data-i18n="long.note">Nights 1 to 5 are free. One purchase opens every night after, for good, with no ads and nothing else to buy. If you bought Reaper when it was a paid app, you already own it all.</p>
         </div>
       </section>
 
@@ -163,20 +208,24 @@
         <div class="wrap">
           <div class="gallery">
             <figure>
-              <img src="assets/screenshots/iphone/01-briefing.png" alt="Reaper title screen: REAPER in large bone-white letters, NIGHT 1 in cyan, the line REAP 5 SOULS, and a BEGIN button." width="1434" height="660" loading="lazy">
-              <figcaption data-i18n="screens.briefing">The night's contract</figcaption>
+              <img src="assets/screenshots/iphone/02-night-twist-briefing.png" alt="Night briefing: NIGHT 13, THE PLAGUE VILLAGE in cyan, REAP 29 SOULS, a red line reading TONIGHT: RESTLESS DEAD, and a BEGIN button." width="1434" height="660" loading="lazy">
+              <figcaption data-i18n="screens.briefing">The night's contract, and its twist</figcaption>
             </figure>
             <figure>
               <img src="assets/screenshots/iphone/02-gameplay.png" alt="Gameplay: the reaper stands in a small circle of light beside a gravestone, hearts and a countdown across the top, joystick bottom left." width="1434" height="660" loading="lazy">
               <figcaption data-i18n="screens.gameplay">A small light in a large night</figcaption>
             </figure>
             <figure>
-              <img src="assets/screenshots/iphone/03-tutorial.png" alt="Tutorial card explaining the living: unmarked creatures cost a heart if you reap them." width="1434" height="660" loading="lazy">
-              <figcaption data-i18n="screens.tutorial">Four cards, then you are on your own</figcaption>
+              <img src="assets/screenshots/iphone/04-black-forest.png" alt="Gameplay in the Black Forest: a reaper in an ember-red cloak among pines and dead trees, two skull-marked creatures and several living ones inside its light." width="1434" height="660" loading="lazy">
+              <figcaption data-i18n="screens.forest">The Black Forest</figcaption>
             </figure>
             <figure>
-              <img src="assets/screenshots/iphone/04-profile.png" alt="Reaper profile screen showing cloak colorways and records for deepest night, souls taken, and merciful nights." width="1434" height="660" loading="lazy">
-              <figcaption data-i18n="screens.profile">Records, cloaks, and Game Center</figcaption>
+              <img src="assets/screenshots/iphone/03-frozen-moor-fog.png" alt="Gameplay on the Frozen Moor in fog: a smaller, cold blue circle of light around the reaper, with a quota of 37 souls and five minutes on the clock." width="1434" height="660" loading="lazy">
+              <figcaption data-i18n="screens.moor">The Frozen Moor, in fog</figcaption>
+            </figure>
+            <figure>
+              <img src="assets/screenshots/iphone/05-profile-rewards.png" alt="Reaper profile showing the rank PALE RIDER, records, eleven cloaks with the deepest two still locked, and the scythe trails." width="1434" height="660" loading="lazy">
+              <figcaption data-i18n="screens.profile">Ranks, cloaks, trails, and Game Center</figcaption>
             </figure>
             <figure>
               <img src="assets/screenshots/iphone/05-paused.png" alt="Paused screen with music, sound, and haptics toggles and a resume button." width="1434" height="660" loading="lazy">
@@ -189,12 +238,12 @@
       <section class="section">
         <div class="wrap cloaks">
           <div class="cloaks-shot reveal">
-            <img src="assets/screenshots/ipad/04-profile.png" alt="Reaper profile on iPad showing the cloak picker with five colorways and the records panel underneath." width="1032" height="1376" loading="lazy">
+            <img src="assets/screenshots/ipad/05-profile-rewards.png" alt="Reaper profile on iPad: the rank PALE RIDER, eleven cloaks with Abyss and Wraith still locked behind nights 40 and 50, and six scythe trails." width="1376" height="1032" loading="lazy">
           </div>
           <div>
             <p class="eyebrow" data-i18n="cloaks.eyebrow">Wear something else</p>
-            <h2 class="section-title" data-i18n="cloaks.title">Five cloaks. None of them help.</h2>
-            <p class="section-lede" data-i18n="cloaks.text">Colorways are a palette swap on the same pixel art, so the cloak changes and the odds do not. All five are free, and the one you pick carries over to every night.</p>
+            <h2 class="section-title" data-i18n="cloaks.title">Eleven cloaks. None of them help.</h2>
+            <p class="section-lede" data-i18n="cloaks.text">Colorways are a palette swap on the same pixel art, so the cloak changes and the odds do not. Five are yours from the start. Six more are earned by surviving deeper, from night 15 to night 50.</p>
             <div class="swatches">
               <div class="swatch">
                 <i style="background: linear-gradient(150deg, #2c2e3a 0%, #101016 100%)"></i>
@@ -216,15 +265,45 @@
                 <i style="background: linear-gradient(150deg, #be9630 0%, #8c681c 100%)"></i>
                 <span data-i18n="cloaks.gold">Gold</span>
               </div>
+              <div class="swatch">
+                <i style="background: linear-gradient(150deg, #707076 0%, #46464a 100%)"></i>
+                <span data-i18n="cloaks.ash">Ash</span>
+                <small data-i18n="cloaks.night15">Night 15</small>
+              </div>
+              <div class="swatch">
+                <i style="background: linear-gradient(150deg, #c45c1e 0%, #762c0e 100%)"></i>
+                <span data-i18n="cloaks.ember">Ember</span>
+                <small data-i18n="cloaks.night20">Night 20</small>
+              </div>
+              <div class="swatch">
+                <i style="background: linear-gradient(150deg, #6ea0c8 0%, #2e4e70 100%)"></i>
+                <span data-i18n="cloaks.frost">Frost</span>
+                <small data-i18n="cloaks.night25">Night 25</small>
+              </div>
+              <div class="swatch">
+                <i style="background: linear-gradient(150deg, #607c30 0%, #32481c 100%)"></i>
+                <span data-i18n="cloaks.plague">Plague</span>
+                <small data-i18n="cloaks.night30">Night 30</small>
+              </div>
+              <div class="swatch">
+                <i style="background: linear-gradient(150deg, #1e122c 0%, #040406 100%)"></i>
+                <span data-i18n="cloaks.abyss">Abyss</span>
+                <small data-i18n="cloaks.night40">Night 40</small>
+              </div>
+              <div class="swatch">
+                <i style="background: linear-gradient(150deg, #7ef9ff 0%, #1c363c 100%)"></i>
+                <span data-i18n="cloaks.wraith">Wraith</span>
+                <small data-i18n="cloaks.night50">Night 50</small>
+              </div>
             </div>
-            <p class="cloaks-note" data-i18n="cloaks.note">Premium cloaks arrive in a future update.</p>
+            <p class="cloaks-note" data-i18n="cloaks.note">Achievements unlock five scythe trails, and eight ranks mark how deep you have gone, from Wandering Shade to Death Itself.</p>
           </div>
         </div>
       </section>
 
       <section class="section">
         <div class="wrap">
-          <h2 class="section-title" data-i18n="ach.title">Nine ways to be remembered.</h2>
+          <h2 class="section-title" data-i18n="ach.title">Seventeen ways to be remembered.</h2>
           <p class="section-lede" data-i18n="ach.lede">Achievements and the deepest-night leaderboard run through Game Center. Sign in and they sync. Stay signed out and everything still records on your device.</p>
           <div class="achievements">
             <article class="ach reveal">
@@ -259,9 +338,41 @@
               <h3 data-i18n="ach.reaped.title">The reaper, reaped</h3>
               <p data-i18n="ach.reaped.text">Die. Even Death has quotas.</p>
             </article>
-            <article class="ach ach-wide reveal">
+            <article class="ach reveal">
               <h3 data-i18n="ach.hundred.title">Hundred souls</h3>
-              <p data-i18n="ach.hundred.text">Collect one hundred souls, all time. The count never resets, however many nights it takes you.</p>
+              <p data-i18n="ach.hundred.text">Collect one hundred souls, all time.</p>
+            </article>
+            <article class="ach reveal">
+              <h3 data-i18n="ach.n15.title">The long night</h3>
+              <p data-i18n="ach.n15.text">Complete night 15.</p>
+            </article>
+            <article class="ach reveal">
+              <h3 data-i18n="ach.n20.title">Twenty tolls</h3>
+              <p data-i18n="ach.n20.text">Complete night 20.</p>
+            </article>
+            <article class="ach reveal">
+              <h3 data-i18n="ach.n30.title">Thirty graves</h3>
+              <p data-i18n="ach.n30.text">Complete night 30.</p>
+            </article>
+            <article class="ach reveal">
+              <h3 data-i18n="ach.souls500.title">Soul hoarder</h3>
+              <p data-i18n="ach.souls500.text">Collect five hundred souls, all time.</p>
+            </article>
+            <article class="ach reveal">
+              <h3 data-i18n="ach.souls1000.title">Thousand souls</h3>
+              <p data-i18n="ach.souls1000.text">Collect one thousand souls, all time.</p>
+            </article>
+            <article class="ach reveal">
+              <h3 data-i18n="ach.saint.title">Saint of the scythe</h3>
+              <p data-i18n="ach.saint.text">Complete ten nights without touching the living.</p>
+            </article>
+            <article class="ach reveal">
+              <h3 data-i18n="ach.fog.title">Fog walker</h3>
+              <p data-i18n="ach.fog.text">Complete a night swallowed by fog.</p>
+            </article>
+            <article class="ach ach-wide reveal">
+              <h3 data-i18n="ach.n50.title">Eternal night</h3>
+              <p data-i18n="ach.n50.text">Complete night 50. Nobody is meant to get here.</p>
             </article>
           </div>
         </div>
@@ -302,7 +413,7 @@
       <section class="section closing">
         <div class="wrap">
           <h2 data-i18n="closing.title">Dawn is coming either way.</h2>
-          <p data-i18n="closing.text">Reaper is out now on iPhone and iPad. Support is open if you need it.</p>
+          <p data-i18n="closing.text">Reaper is free on iPhone and iPad, and the first five nights cost nothing. Support is open if you need it.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://apps.apple.com/app/reaper-before-dawn/id6802620718" target="_blank" rel="noopener" data-i18n="cta.store">Download on the App Store</a>
             <a class="btn btn-ghost" href="/support" data-i18n="nav.support">Support</a>

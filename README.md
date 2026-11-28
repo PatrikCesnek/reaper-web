@@ -50,12 +50,15 @@ string has to carry a link.
 
 ## Assets
 
-`assets/screenshots/` holds the App Store screenshots from the game repo,
-scaled to half size for the web. Regenerate them with:
+`assets/screenshots/` holds App Store screenshots scaled to half size for the
+web: iPhone shots from 2868x1320 to 1434 wide, iPad shots from 2752x2064 to
+1376 wide. The 1.1 shots (`02-night-twist-briefing` to `05-profile-rewards`)
+come from the 1.1 App Store screenshot set; the hero and tutorial shots are
+from 1.0. To swap one in:
 
 ```sh
-cp ../reaper-game/Marketing/AppStoreScreenshots/iPhone-6.9-2868x1320/*.png assets/screenshots/iphone/
-for f in assets/screenshots/iphone/*.png; do sips -Z 1434 "$f" --out "$f"; done
+sips -Z 1434 path/to/iphone-shot.png --out assets/screenshots/iphone/<name>.png
+sips -Z 1376 path/to/ipad-shot.png --out assets/screenshots/ipad/<name>.png
 ```
 
 `assets/icon.png`, `apple-touch-icon.png`, and `favicon.png` are downscales of
